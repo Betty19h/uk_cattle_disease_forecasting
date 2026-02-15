@@ -1,0 +1,20 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data not to commit
+data/raw/
+
+# Large model artefacts
+*.keras
+*.h5
+*.joblib
+*.pkl
+
+# Run logs / temporary
+*.log
+.DS_Store
